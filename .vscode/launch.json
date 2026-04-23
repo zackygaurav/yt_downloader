@@ -12,14 +12,14 @@
             "flutterMode": "debug"
         },
         {
-            "name": "yt_downloader (profile mode)",
+            "name": "profile yt_downloader",
             "type": "dart",
             "request": "launch",
             "program": "lib/main.dart",
             "flutterMode": "profile"
         },
         {
-            "name": "yt_downloader (release mode)",
+            "name": "release yt_downloader",
             "type": "dart",
             "request": "launch",
             "program": "lib/main.dart",
